@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/code-banner.png" alt="CODE v0.1.2" width="900">
+</p>
+
 # CODE para MacBook (coded-V1)
 
 [![CODE](https://img.shields.io/badge/CODE-v0.1.2-7C3AED?style=for-the-badge)](https://github.com/gabriel04112013gg-tech/coded-V1-mac)
