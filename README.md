@@ -15,6 +15,10 @@
 - **Template/base:** OpenCode — todos os créditos ao projeto original
 - **Versão:** `0.1.2` (ver `VERSION`)
 
+## Modos e arquitetura
+
+Veja [MODOS.md](MODOS.md) — o que é nativo do OpenCode, o que adicionamos, a lista de agents/commands desta edição e como funciona o `coded-unlock`.
+
 ## Instalação (Homebrew)
 
 Pré-requisitos: [Homebrew](https://brew.sh) e Python 3. O instalador cuida do resto e pede confirmação antes de cada mudança.
