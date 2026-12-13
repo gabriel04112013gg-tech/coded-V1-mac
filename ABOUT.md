@@ -1,0 +1,1 @@
+CODE para MacBook (coded-V1) — um MOD do OpenCode criado por Gabriel. Rebrand via Homebrew, título próprio, agentes/comandos/plugins, sala multiplayer, preservação automática e trava por token com `coded-guard`. Sem systemd, GNOME, X11 ou pagamentos. O OpenCode é o template e o motor original; todos os créditos a ele.
